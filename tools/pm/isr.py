@@ -12,4 +12,4 @@ for vec in (0x10, 0x11, 0x12):
     g = m.r(idt + vec * 8, 8); off = g[0] | (g[1] << 8) | ((g[6] | (g[7] << 8)) << 16); sel = g[2] | (g[3] << 8)
     b, lim, acc, fl = seg_base(m, sel); print('vec', hex(vec), 'sel', hex(sel), 'off', hex(off), 'base', hex(b), 'type', hex(g[5]), 'fl', hex(fl))
     if vec == 0x10:
-        open('/tmp/isr.bin', 'wb').write(m.r(b + off, 0x300)); print(subprocess.run(['ndisasm', '-b16', '-o', hex(off), '/tmp/isr.bin'], capture_output=True, text=True).stdout[:6000])
+        open(os.path.expanduser('~/tmp/claude/isr.bin'), 'wb').write(m.r(b + off, 0x300)); print(subprocess.run(['ndisasm', '-b16', '-o', hex(off), os.path.expanduser('~/tmp/claude/isr.bin')], capture_output=True, text=True).stdout[:6000])
