@@ -1,5 +1,16 @@
 # Crystal Dream II — Field Notes
 
+<!-- screenshots -->
+<p align="center">
+<a href="https://kassoulet.github.io/Crystal_Dream_2_by_Triton/"><img src="figures/screenshots/1.webp" width="24%" alt="Screenshot 1"></a>
+<a href="https://kassoulet.github.io/Crystal_Dream_2_by_Triton/"><img src="figures/screenshots/2.webp" width="24%" alt="Screenshot 2"></a>
+<a href="https://kassoulet.github.io/Crystal_Dream_2_by_Triton/"><img src="figures/screenshots/3.webp" width="24%" alt="Screenshot 3"></a>
+<a href="https://kassoulet.github.io/Crystal_Dream_2_by_Triton/"><img src="figures/screenshots/4.webp" width="24%" alt="Screenshot 4"></a>
+</p>
+
+Pictures of the site's player, which shows a recording of the demo's own run. [Play it in the browser](https://kassoulet.github.io/Crystal_Dream_2_by_Triton/).
+<!-- /screenshots -->
+
 A static, dependency-free website about Triton's 1993 MS-DOS demo
 *Crystal Dream II*: the production, the reverse-engineering process,
 annotated routines checked against the binary, and a playable browser
